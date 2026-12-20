@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baggage Information</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">✈ KHADIDJA'S AIRPORT ASSISTANT</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="flights.html">Flights</a>
+        <a href="baggage.html">Baggage</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Baggage Information</h1>
+    <p>Track your baggage journey.</p>
+</section>
+
+<section class="section">
+
+    <div class="section-heading">
+        <h2>Track Your Baggage</h2>
+        <p>Enter your passenger and flight information.</p>
+    </div>
+
+    <div class="baggage-box">
+        <form id="baggage-form">
+
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" placeholder="Your first name" required>
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" placeholder="Your last name" required>
+
+            <label for="baggage-flight">Flight Number</label>
+            <input type="text" id="baggage-flight" placeholder="Example: AH 1001" required>
+
+            <button type="submit" class="main-btn">Track Baggage</button>
+
+        </form>
+
+        <div id="baggage-result" class="baggage-result"></div>
+    </div>
+
+    <p class="demo-notice">
+        This is a demonstration baggage tracking system, not a live airport service.
+    </p>
+
+</section>
+
+<footer>
+    <h3>KHADIDJA'S AIRPORT ASSISTANT</h3>
+    <p>Your journey, made easier.</p>
+</footer>
+
+<script src="../javascript/script.js"></script>
+</body>
+</html>

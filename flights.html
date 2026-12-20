@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flights - Airport Assistant</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">✈ KHADIDJA'S AIRPORT ASSISTANT</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="flights.html">Flights</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Flight Information</h1>
+    <p>Find the flight that suits your journey.</p>
+</section>
+
+<section class="section">
+
+    <div class="flight-search">
+        <div>
+            <label for="flight-destination">Choose destination</label>
+            <select id="flight-destination">
+                <option value="">Select a destination</option>
+                <option value="Paris">Paris</option>
+                <option value="Istanbul">Istanbul</option>
+                <option value="Rome">Rome</option>
+                <option value="Dubai">Dubai</option>
+                <option value="London">London</option>
+                <option value="Barcelona">Barcelona</option>
+            </select>
+        </div>
+
+        <button id="search-flight" class="main-btn">Search Flights</button>
+    </div>
+
+    <div class="section-heading results-heading">
+        <p class="section-label">AVAILABLE OPTIONS</p>
+        <h2 id="selected-destination">Choose Your Destination</h2>
+    </div>
+
+    <div id="flight-results" class="flight-results"></div>
+
+    <p class="demo-notice">
+        Demonstration only: flight schedules and fares are fictional.
+    </p>
+
+</section>
+
+<footer>
+    <h3>KHADIDJA'S AIRPORT ASSISTANT</h3>
+    <p>Your journey, made easier.</p>
+</footer>
+
+<script src="../javascript/script.js"></script>
+</body>
+</html>
